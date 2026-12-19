@@ -2,8 +2,8 @@
 
 [SPlayer for Android](https://github.com/SPlayer-Dev/SPlayer-for-Android)（旧版 Android 移植）的官方文档站点，基于 [VitePress](https://vitepress.dev/) 构建，结构与视觉仿照上游桌面版文档站 [splayer.imsyy.top](https://splayer.imsyy.top/)。
 
-- 线上地址：[legacy.sfa.l.cd](https://legacy.sfa.l.cd)；
-- 下一代 Android 版（SPlayer for Android Next）的文档站位于本工作区根目录，线上地址 [next.sfa.l.cd](https://next.sfa.l.cd)。
+- 线上地址：[legacy.sfa.kuromo.dev](https://legacy.sfa.kuromo.dev)；
+- 下一代 Android 版（SPlayer for Android Next）的文档站位于本工作区根目录，线上地址 [next.sfa.kuromo.dev](https://next.sfa.kuromo.dev)。
 
 ## 快速开始
 
@@ -42,7 +42,7 @@ pnpm docs:preview   # 预览生产构建
 
 ## 官方域名与防骗声明
 
-本项目的首要分发渠道为 GitHub 仓库；`legacy.sfa.l.cd` 与 `next.sfa.l.cd` 为开发组授权的**二级分发域名**，仅用于文档访问与下载分发。**以 `l.cd` 为根域的任何其他子域均与本项目及其开发组无关**，亦从未被授权分发安装包或提供付费、「客服」等服务。请谨防仿冒站点与二次打包安装包；因使用非官方渠道产生的一切损失由当事人自行承担，本项目及其开发组概不负责。
+本项目的首要分发渠道为 GitHub 仓库；`legacy.sfa.kuromo.dev` 与 `next.sfa.kuromo.dev` 为开发组授权的**二级分发域名**，仅用于文档访问与下载分发。**以 `kuromo.dev` 为根域的任何其他子域均与本项目及其开发组无关**，亦从未被授权分发安装包或提供付费、「客服」等服务。请谨防仿冒站点与二次打包安装包；因使用非官方渠道产生的一切损失由当事人自行承担，本项目及其开发组概不负责。
 
 ## 许可证
 
